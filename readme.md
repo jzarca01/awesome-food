@@ -38,6 +38,7 @@
 - [Genetic-Soylent](https://github.com/nick/genetic-soylent) - This project generates soylent recipes based on genetic algorithms.
 - [hasgluten](https://github.com/hasgluten/hasgluten) - Quick and Accurate Gluten-Free Foods List.
 - [diy-proofing-box](https://github.com/hendricius/diy-proofing-box) - Build your own DIY proofing box for sourdough, yoghurt and pizza. Featuring a raspberry pi and night vision.
+- [starter-check](https://github.com/janibert1/starter-check) - Free sourdough starter mold/hooch diagnostic quiz, sourced from King Arthur Baking. No signup.
 - [Mealie](https://github.com/hay-kot/mealie) - Mealie is a self hosted recipe manager and meal planner.
 - [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) - Self-hosted recipe manager with meal planning, shopping lists, and cookbook organization.
 - [grocy](https://github.com/grocy/grocy) - Web-based self-hosted groceries and household management solution with recipe and meal planning features.
@@ -45,8 +46,12 @@
 - [Recipya](https://github.com/reaper47/recipya) - A clean, simple and powerful self-hosted recipe manager.
 - [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-server) - A collaborative, free and open database of food products from around the world.
 - [ShrinkWatch EU](https://github.com/emirmrkaljevic/shrinkwatch-eu) - Firefox extension that shows the price per kg or litre on EU grocery shops and warns when a pack shrinks for the same price.
+- [Cheese Database](https://cheese-database.com) - Cheese reference encyclopedia by name, milk type, style, and country.
+- [Pasta Database](https://pastadatabase.com) - Pasta shapes with dimensions, cook times, sauce pairings, and substitutes.
 - [Veganify](https://github.com/frontendnetwork/veganify) - A web app to scan EAN barcodes and check if a product is vegan-friendly, with a database of over 3 million products.
 - [RasPiBrew](https://github.com/steve71/RasPiBrew) - Raspberry Pi Temperature Controller for homebrewing and sous vide cooking .
+- [Recall Kitchen](https://recallkitchen.com/) - Free web app to search government recall notices (CPSC, FDA, USDA FSIS, NHTSA, Health Canada) by keyword, UPC, product name, make and model, or photo (beta), and save what you own to see new matches.
+- [DoughPlan](https://github.com/SaschaHeyer/doughplan) - Bake-day planning engine for sourdough & micro bakeries: scales baker's-percentage formulas, builds a time-reversed bake schedule, and aggregates a shopping list. Zero-dependency Node library + CLI.
 
 ## Cookbooks
 
@@ -68,7 +73,7 @@
 - [bagels](https://github.com/andrewkern/bagels) - open source bagel recipe; let's raise the quality of bagels worldwide !
 - [HowToCook](https://github.com/Anduin2017/HowToCook) - A programmer's guide to cooking at home with step-by-step recipes (Simplified Chinese).
 - [the-sourdough-framework](https://github.com/hendricius/the-sourdough-framework) - Open source book dedicated to helping you make the best possible sourdough bread at home.
-
+- [OneTapRecipes](https://onetaprecipes.com/) - Visual recipe card website with 20,000+ tested recipes across 20 categories — browse by ingredient, cuisine, and dietary need.
 ## Plant-Based
 
 - [vegan_recipes](https://github.com/rochacbruno/vegan_recipes) - A collection of 100% vegan recipes.
@@ -92,6 +97,8 @@
 - [RecipePuppy](http://www.recipepuppy.com/about/api/) - This api lets you search through recipe puppy database of over a million recipes by keyword and/or by search query.
 - [node-ubereats](https://github.com/jzarca01/node-ubereats) - A work in progress API for Uber Eats.
 - [node-simplefeast](https://github.com/jzarca01/node-simplefeast) - An API Wrapper for the app Simple Feast.
+- [Noms](https://noms.sh) - Nutrition data API for 3.7M foods and 298K brands across 230 countries, with barcode lookup and up to 177 nutrients per food.
+- [TableJourney](https://tablejourney.com/agents/) - Free REST API and remote MCP server with verified restaurants, markets and street food in 206 cities, each with provenance (source URL, date checked, open status) and opening hours, plus food festival dates. No key needed.
 
 ### Only available for French market
 
