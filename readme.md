@@ -63,6 +63,7 @@
 - [1337-Noms-The-Hacker-Cookbook](https://github.com/DEAD10C5/1337-Noms-The-Hacker-Cookbook) - The goal of this repo is to collect recipes for an eclectic mix of dishes from around the hacker community.
 - [Vegan-chocolate-seduction-cookbook](https://github.com/the-domains/vegan-chocolate-seduction-cookbook) - Several great vegan chocolate recipes.
 - [food-recipes](https://github.com/obfuscurity/food-recipes) - Honest-to-goodness "real food" recipes.
+- [bento-macros-100](https://github.com/codeaustral-oss/bento-macros-100) - 100 structured 3-compartment bento meal-prep recipes with per-serving calories, protein, carbs, fat, fiber, and prep time as MIT JSON and CSV.
 - [recipes](https://github.com/bzimmerman/recipes) - This repository contains tasty open-source recipes.
 - [tacofancy](https://github.com/sinker/tacofancy) - Community-driven taco repo. stars stars stars.
 - [cookbook](https://github.com/jlinder/cookbook) - Delicious food. Mostly wheat or gluten free.
