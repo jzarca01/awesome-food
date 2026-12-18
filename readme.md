@@ -56,6 +56,7 @@
 - [DoughPlan](https://github.com/SaschaHeyer/doughplan) - Bake-day planning engine for sourdough & micro bakeries: scales baker's-percentage formulas, builds a time-reversed bake schedule, and aggregates a shopping list. Zero-dependency Node library + CLI.
 - [Gram](https://gram-lang.org/) - An open-source plain-text recipe language for developers who cook. Get baker's percentages, reusable base recipes, scaling, and backward-scheduled cooking plans. All compiled offline.
 - [delivery-app-photo-specs](https://github.com/codeaustral-oss/delivery-app-photo-specs) - Open CC-BY-4.0 JSON & CSV dataset of menu photo dimensions, aspect ratios, file limits, and AI-image policies across 24 global food delivery platforms.
+- [PrepSheet Week Builder](https://steffanbloem2024-ship-it.github.io/printable-weekly-meal-prep-planner-pdfs/planner.html) - Free browser tool for planning a week of family dinners: pick five (or add your own with their ingredients) and it merges them into one aisle-sorted grocery list and a prep list to print. No signup; data stays in your browser.
 
 ## Cookbooks
 
