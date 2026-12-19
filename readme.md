@@ -57,6 +57,8 @@
 - [Gram](https://gram-lang.org/) - An open-source plain-text recipe language for developers who cook. Get baker's percentages, reusable base recipes, scaling, and backward-scheduled cooking plans. All compiled offline.
 - [delivery-app-photo-specs](https://github.com/codeaustral-oss/delivery-app-photo-specs) - Open CC-BY-4.0 JSON & CSV dataset of menu photo dimensions, aspect ratios, file limits, and AI-image policies across 24 global food delivery platforms.
 
+- [Velora Foods Cooking Converters](https://velorafoods.store/cooking-converters/) - Free browser-based cooking converters for ingredient weights, cups, spoons, temperatures and pan sizes.
+
 ## Cookbooks
 
 - [tasty-cooking](https://github.com/douvy/tasty-cooking) - A collection of high-quality and easy-to-follow recipes with best-in-class minimalist responsive design, focused on speed, accessibility, and visual appeal.
