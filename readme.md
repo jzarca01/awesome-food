@@ -107,6 +107,7 @@
 - [RestoSignals](https://restosignals.com/docs) - REST API and remote MCP server for US restaurants and bars 1-6 months before they open, built from public liquor-license, food-permit and business filings and scored 0-100, plus a liquor-license lookup. Free tier.
 - [MealPrepFinder True Cost API](https://mealprepfinder.com/mcp/) - Free CC BY 4.0 JSON/CSV dataset and remote MCP server covering 655 US meal delivery services, local kitchens, and meal planning apps, plus verified all-in per-meal pricing (shipping and mandatory fees included) across 54 brands. No API key needed.
 - [Prefectures Tea API](https://www.prefecturestea.com/tea-and-caffeine-connector) - Free, no-key REST JSON API (OpenAPI 3.1), CC-BY-4.0 datasets, and remote MCP server for Japanese tea brewing ratios, caffeine half-life sleep cutoffs, verified café chain caffeine menus, and 100-year MAFF Japanese tea production data.
+- [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/restaurant?utm_source=awesome-food&utm_medium=integration) - Look up restaurant menus and prices by location, check reservation availability, and find nutrition facts via API or MCP.
 
 ### Only available for French market
 
