@@ -56,6 +56,7 @@
 - [DoughPlan](https://github.com/SaschaHeyer/doughplan) - Bake-day planning engine for sourdough & micro bakeries: scales baker's-percentage formulas, builds a time-reversed bake schedule, and aggregates a shopping list. Zero-dependency Node library + CLI.
 - [Gram](https://gram-lang.org/) - An open-source plain-text recipe language for developers who cook. Get baker's percentages, reusable base recipes, scaling, and backward-scheduled cooking plans. All compiled offline.
 - [delivery-app-photo-specs](https://github.com/codeaustral-oss/delivery-app-photo-specs) - Open CC-BY-4.0 JSON & CSV dataset of menu photo dimensions, aspect ratios, file limits, and AI-image policies across 24 global food delivery platforms.
+- [Nutrition Label Tool](https://nutritionlabeltool.com/) - Browser-based FDA 21 CFR 101.9 Nutrition Facts and 21 CFR 101.36 Supplement Facts label generator with USDA nutrient lookup, rounding rules, and print-ready vector export.
 
 ## Cookbooks
 
