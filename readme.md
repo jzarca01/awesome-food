@@ -104,6 +104,7 @@
 - [Noms](https://noms.sh) - Nutrition data API for 3.7M foods and 298K brands across 230 countries, with barcode lookup and up to 177 nutrients per food.
 - [TableJourney](https://tablejourney.com/agents/) - Free REST API and remote MCP server with verified restaurants, markets and street food in 206 cities, each with provenance (source URL, date checked, open status) and opening hours, plus food festival dates. No key needed.
 - [RestoSignals](https://restosignals.com/docs) - REST API and remote MCP server for US restaurants and bars 1-6 months before they open, built from public liquor-license, food-permit and business filings and scored 0-100, plus a liquor-license lookup. Free tier.
+- [MealPrepFinder True Cost API](https://mealprepfinder.com/mcp/) - Free CC BY 4.0 JSON/CSV dataset and remote MCP server covering 655 US meal delivery services, local kitchens, and meal planning apps, plus verified all-in per-meal pricing (shipping and mandatory fees included) across 54 brands. No API key needed.
 
 ### Only available for French market
 
