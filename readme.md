@@ -105,6 +105,7 @@
 - [TableJourney](https://tablejourney.com/agents/) - Free REST API and remote MCP server with verified restaurants, markets and street food in 206 cities, each with provenance (source URL, date checked, open status) and opening hours, plus food festival dates. No key needed.
 - [RestoSignals](https://restosignals.com/docs) - REST API and remote MCP server for US restaurants and bars 1-6 months before they open, built from public liquor-license, food-permit and business filings and scored 0-100, plus a liquor-license lookup. Free tier.
 - [MealPrepFinder True Cost API](https://mealprepfinder.com/mcp/) - Free CC BY 4.0 JSON/CSV dataset and remote MCP server covering 655 US meal delivery services, local kitchens, and meal planning apps, plus verified all-in per-meal pricing (shipping and mandatory fees included) across 54 brands. No API key needed.
+- [Prefectures Tea API](https://www.prefecturestea.com/tea-and-caffeine-connector) - Free, no-key REST JSON API (OpenAPI 3.1), CC-BY-4.0 datasets, and remote MCP server for Japanese tea brewing ratios, caffeine half-life sleep cutoffs, verified café chain caffeine menus, and 100-year MAFF Japanese tea production data.
 
 ### Only available for French market
 
@@ -120,6 +121,7 @@
 
 - [fitness](https://github.com/jamesflorentino/fitness) - Some of @jamesflorentino mumbo jumbo about training and nutrition. Take them with a grain of salt.
 - [affordable-whey](https://github.com/prkeshri/affordable-whey) - Can be used to calculate out of a few available Whey proteins. which one is most affordable in terms of Cost per Serving. Also gives. total servings.
+- [Supplement label dataset](https://github.com/EvyatarHaim1/supplement-labels) - Label facts of about 600 supplements and 99 protein bar flavors as printed, with source and read date per row (CC BY 4.0; bar rows ODbL).
 
 ## Things to read
 
