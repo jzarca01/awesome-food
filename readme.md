@@ -57,6 +57,7 @@
 - [Gram](https://gram-lang.org/) - An open-source plain-text recipe language for developers who cook. Get baker's percentages, reusable base recipes, scaling, and backward-scheduled cooking plans. All compiled offline.
 - [delivery-app-photo-specs](https://github.com/codeaustral-oss/delivery-app-photo-specs) - Open CC-BY-4.0 JSON & CSV dataset of menu photo dimensions, aspect ratios, file limits, and AI-image policies across 24 global food delivery platforms.
 - [LoadedMath](https://www.loadedmath.com/) - Estimate the caffeine in a loaded tea from its ingredients and serving sizes.
+- [SipCalcs](https://sipcalcs.com/) - Free Starbucks calorie and nutrition calculator for 217 items, with customization for milk, syrups and toppings, whole-order totals, three-drink comparison and caffeine tracking.
 
 ## Cookbooks
 
