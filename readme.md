@@ -120,6 +120,7 @@
 
 - [fitness](https://github.com/jamesflorentino/fitness) - Some of @jamesflorentino mumbo jumbo about training and nutrition. Take them with a grain of salt.
 - [affordable-whey](https://github.com/prkeshri/affordable-whey) - Can be used to calculate out of a few available Whey proteins. which one is most affordable in terms of Cost per Serving. Also gives. total servings.
+- [Supplement label dataset](https://github.com/EvyatarHaim1/supplement-labels) - Label facts of about 600 supplements and 99 protein bar flavors as printed, with source and read date per row (CC BY 4.0; bar rows ODbL).
 
 ## Things to read
 
